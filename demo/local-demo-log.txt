@@ -1,0 +1,112 @@
+0. ronde-bob (local) - addr: g1z48r4ezyujp4hx5vngfcnact479zykcmlvmzs6 pub: gpub1pgfj7ard9eg82cjtv4u4xetrwqer2dntxyfzxz3pqt6r40hvg9xvspxr34lwuzpg22jd6yyk66yelk4nufxk7eqqx4lux2cs8dv, path: <nil>
+1. ronde-citra (local) - addr: g1q0xc05w83c7ek7su9jqf0kj75plk2dm4ahd3gh pub: gpub1pgfj7ard9eg82cjtv4u4xetrwqer2dntxyfzxz3pq0h57pn7xx7fdtr4yp3wla8jd5hrgg5epa7s9vydgc0vdk0ccc02qngrqaj, path: <nil>
+2. ronde-dev (local) - addr: g1cg2pjg8hlckpkjssq2kdc4ys6w3gx8wcjqhm7n pub: gpub1pgfj7ard9eg82cjtv4u4xetrwqer2dntxyfzxz3pq05kzxrcn53mxa0n2x0cly24akg4anp337tmk4f9t5lwftpy93smg7ykmyf, path: <nil>
+GnoWeb      ┃ I using default package path=gno.land/r/g1cg2pjg8hlckpkjssq2kdc4ys6w3gx8wcjqhm7n/ronde
+Event       ┃ I sending event to clients clients=0 type=NODE_RESET event={}
+GnoWeb      ┃ I crawl policy noindex=true canonical_origin=""
+GnoWeb      ┃ I gnoweb started lisn=http://127.0.0.1:8888
+            ┃ I node is ready took=3.206273151s
+== CreateCircle
+(1 int)
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   3506940
+HEIGHT:     3
+STORAGE DELTA:  3161 bytes
+== Join bob
+
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   3357483
+HEIGHT:     5
+STORAGE DELTA:  854 bytes
+== Join citra
+
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   3374961
+HEIGHT:     7
+STORAGE DELTA:  839 bytes
+== Start
+
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   2657836
+HEIGHT:     9
+EVENTS:     []
+== Pay ronde-dev
+Enter password.
+
+
+
+== Pay ronde-bob
+Enter password.
+
+
+
+== Pay ronde-citra
+Enter password.
+
+
+
+== Render home
+height: 0
+data: # Ronde — arisan, on-chain
+
+Rotating savings circles (arisan / ROSCA) with the pot, the draw, and everyone's payment record on-chain. No organiser holding the money, no notebook, no living-room draw.
+
+- Circles: **1**
+- Pots paid out: **3 GNOT**
+
+## How to play
+
+1. `CreateCircle(name, contributionUgnot, maxMembers, roundMinutes)` — you are member #1.
+2. Friends `Join(circleID)` while it is open.
+3. Organiser `Start(circleID)` (min 3 members). Rounds = members; everyone wins once.
+4. Every round each member `Pay(circleID)` with exactly the contribution attached. Last payment triggers the draw and pays the pot instantly.
+5. Deadline passed with payments missing? Anyone calls `CloseRound(circleID)`: winner gets what was collected, non-payers get a public strike.
+
+See `:help` for the full rules, `:circle/<id>` for a circle, `:member/<address>` for a reputation.
+
+## Circles
+
+| # | Name | Status | Members | Contribution | Round |
+|---|------|--------|---------|--------------|-------|
+| 1 | Arisan RT 05 | active | 3/10 | 1 GNOT | 2/3 |
+
+== Render circle
+height: 0
+data: # Circle #1 — Arisan RT 05
+
+- Status: **active**
+- Organiser: `g1cg2pjg8hlckpkjssq2kdc4ys6w3gx8wcjqhm7n`
+- Contribution: **1 GNOT** per member per round
+- Pot when everyone pays: **3 GNOT**
+- Members: 3/10
+- Round length: 1440 minutes
+- Current round: **2 of 3**
+- Deadline (unix): 1797084820
+- Paid this round: 0/3
+
+## Members
+
+| Member | Paid this round | Won a pot | Strikes (all circles) |
+|--------|-----------------|-----------|-----------------------|
+| `g1cg2pjg8hlckpkjssq2kdc4ys6w3gx8wcjqhm7n` | no | no | 0 |
+| `g1z48r4ezyujp4hx5vngfcnact479zykcmlvmzs6` | no | yes | 0 |
+| `g1q0xc05w83c7ek7su9jqf0kj75plk2dm4ahd3gh` | no | no | 0 |
+
+## Results
+
+| Round | Winner | Pot | Paid |
+|-------|--------|-----|------|
+| 1 | `g1z48r4ezyujp4hx5vngfcnact479zykcmlvmzs6` | 3 GNOT | 3/3 |
+
